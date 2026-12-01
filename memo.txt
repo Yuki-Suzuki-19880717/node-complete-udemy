@@ -1,0 +1,2 @@
+・Stripe.jsの公式ドキュメント
+https://stripe.com/docs
