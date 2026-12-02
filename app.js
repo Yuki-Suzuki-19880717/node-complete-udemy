@@ -30,8 +30,8 @@ const store = new MongoDBStore({
 });
 const csrfProtection = csrf();
 
-const privateKey = fs.readFileSync('server.key');// 秘密鍵
-const certificate = fs.readFileSync('server.cert');// 証明書
+// const privateKey = fs.readFileSync('server.key');// 秘密鍵
+// const certificate = fs.readFileSync('server.cert');// 証明書
 
 const fileStorage = multer.diskStorage({
   destination: (req, file, cb) => {
