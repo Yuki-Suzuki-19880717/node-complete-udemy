@@ -18,7 +18,7 @@ const errorController = require('./controllers/error');
 const User = require('./models/user');
 
 const MONGODB_URI =
-  `mongodb://${process.env.MONGO_USER}:${process.env.MONGO_PASSWORD}@ac-yxbxt5z-shard-00-00.xzw7vnk.mongodb.net:27017,ac-yxbxt5z-shard-00-01.xzw7vnk.mongodb.net:27017,ac-yxbxt5z-shard-00-02.xzw7vnk.mongodb.net:27017/${process.env.MONGO_DEFAULT_DATABASE}shop?ssl=true&replicaSet=atlas-nvnrux-shard-0&authSource=admin&appName=Cluster0`;
+  `mongodb://${process.env.MONGO_USER}:${process.env.MONGO_PASSWORD}@ac-yxbxt5z-shard-00-00.xzw7vnk.mongodb.net:27017,ac-yxbxt5z-shard-00-01.xzw7vnk.mongodb.net:27017,ac-yxbxt5z-shard-00-02.xzw7vnk.mongodb.net:27017/${process.env.MONGO_DEFAULT_DATABASE}?ssl=true&replicaSet=atlas-nvnrux-shard-0&authSource=admin&appName=Cluster0`;
 
 // const MONGODB_URI = 'mongodb://test_user_01:testuser01pass@ac-yxbxt5z-shard-00-00.xzw7vnk.mongodb.net:27017,ac-yxbxt5z-shard-00-01.xzw7vnk.mongodb.net:27017,ac-yxbxt5z-shard-00-02.xzw7vnk.mongodb.net:27017/shop?ssl=true&replicaSet=atlas-nvnrux-shard-0&authSource=admin&appName=Cluster0';
 // const MONGODB_URI = 'mongodb+srv://maximilian:9u4biljMQc4jjqbe@cluster0-ntrwp.mongodb.net/shop?retryWrites=true';
